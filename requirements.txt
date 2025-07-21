@@ -1,0 +1,5 @@
+discord.py>=2.3.0
+wavelink>=3.0.0
+spotipy>=2.22.1
+python-dotenv>=1.0.0
+lyricsgenius>=3.0.1
